@@ -1,0 +1,114 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cozy Nest: Weligama Beach Villa</title>
+<meta name="claude:search" content="Website for Cozy Nest, a one-bedroom beach villa in Gurubebila, Weligama, Sri Lanka. Shows villa photos, amenities, location, guest reviews and Airbnb booking links.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F8F5F0;--linen:#EFEAE1;--palm:#16302B;--gold:#C69766;--mute:#5A635E;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*,*:before,*:after{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--palm);font:16px/1.75 'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,q,.logo{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.1}
+h1{font-size:clamp(2.7rem,6vw,5.2rem)}h2{font-size:clamp(2.2rem,4.5vw,3.6rem);margin-bottom:20px}h3{font-size:1.6rem}
+em{font-weight:400}p{color:var(--mute)}a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+section{padding:clamp(70px,9vw,130px) max(22px,calc((100% - 1180px)/2))}
+.btn{display:inline-block;padding:13px 26px;border:1px solid var(--palm);border-radius:99px;background:var(--palm);color:var(--bg);font-weight:600;font-size:.9rem;cursor:pointer;transition:transform .25s}
+.alt{background:none;color:var(--palm)}
+header{position:fixed;top:0;left:0;right:0;z-index:9;display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top,0px)) 4vw 12px;background:#f8f5f0d9;backdrop-filter:blur(14px);transition:box-shadow .3s}
+header.on{box-shadow:0 1px 0 #16302b1f}
+.logo{font-size:1.5rem;letter-spacing:.08em}.logo small{display:block;font:500 .6rem 'Plus Jakarta Sans';letter-spacing:.4em}
+nav{display:flex;gap:30px;align-items:center;font-size:.9rem}#menu{display:none;background:none;border:0;font:600 .9rem 'Plus Jakarta Sans';color:var(--palm)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:6vw;align-items:center;min-height:100vh;padding-top:120px;padding-bottom:50px}
+.hero p{max-width:500px;margin:24px 0 32px}.cta{display:flex;gap:12px;flex-wrap:wrap}
+.arch{height:min(74vh,660px);border-radius:999px 999px 6px 6px;overflow:hidden}.arch img{animation:ken 18s ease-out both}
+@keyframes ken{from{transform:scale(1.14)}}
+.hero>div>*{animation:up .9s both}.hero>div>:nth-child(2){animation-delay:.12s}.hero>div>:nth-child(3){animation-delay:.24s}.hero>div>:nth-child(4){animation-delay:.36s}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.stats{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:20px 0;border-block:1px solid #16302b26}
+.linen{background:var(--linen)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,7vw,100px);align-items:center}
+.stack{position:relative;padding:0 18% 90px 0}.stack>img{aspect-ratio:3/4}.stack div{position:absolute;right:0;bottom:0;width:52%;aspect-ratio:4/5;border:8px solid var(--linen)}
+q{display:block;font-size:1.8rem;font-style:italic;margin-top:32px;padding-left:22px;border-left:2px solid var(--gold)}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.card{padding:28px;border:1px solid #16302b1f;border-radius:14px;background:#fff8;transition:transform .3s}.card.w{grid-column:span 2}
+.card svg{width:30px;height:30px;fill:none;stroke:var(--gold);stroke-width:1.5;margin-bottom:28px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}.tabs .btn{padding:8px 18px}
+.grid{columns:3;column-gap:14px}.grid button{display:block;width:100%;margin-bottom:14px;border:0;background:none;overflow:hidden;border-radius:8px;cursor:zoom-in;break-inside:avoid}
+.grid img{height:auto;transition:transform .7s}
+.way li{list-style:none;display:grid;grid-template-columns:130px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid #16302b26}
+.way b{font:500 1.3rem 'Cormorant Garamond'}
+.map{min-height:420px;border-radius:200px 200px 10px 10px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px;text-align:center;padding:30px;background:repeating-radial-gradient(circle at 30% 110%,var(--linen) 0 26px,#dfd8ca 27px 28px)}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:20px 0}
+figure{flex:0 0 100%;scroll-snap-align:start;text-align:center;padding:0 5%}figure q{border:0;padding:0;margin:0 auto 18px;max-width:760px;font-size:clamp(1.6rem,3.2vw,2.5rem)}
+.ctr{text-align:center}.ctr .cta{justify-content:center;align-items:center}
+.book{background:var(--palm) repeating-radial-gradient(circle at 50% 160%,#0000 0 38px,#ffffff0a 39px 40px);color:var(--bg)}.book p{color:#d5ddd9;margin-bottom:30px}
+.book .btn{background:var(--gold);border-color:var(--gold);color:var(--palm)}.book .alt{background:none;color:var(--bg)}
+footer{padding:44px 22px;text-align:center;font-size:.85rem;color:var(--mute)}footer a{margin:0 10px;text-decoration:underline}
+.js .rv{opacity:0;transform:translateY(30px)}.js .rv{transition:.9s}.js .rv.in{opacity:1;transform:none}
+dialog{width:100vw;height:100%;max-width:none;max-height:none;border:0;background:#0e201cf5;padding:60px 16px}dialog img{object-fit:contain}
+dialog button{position:absolute;background:#fff2;color:#fff;border:0;border-radius:99px;width:46px;height:46px;font-size:1.3rem;cursor:pointer;bottom:10px}
+#pre{position:fixed;inset:0;z-index:20;background:var(--bg);display:grid;place-items:center;font:italic 2.4rem 'Cormorant Garamond';animation:bye .5s .9s forwards}
+@keyframes bye{to{opacity:0;visibility:hidden}}
+@media(hover:hover){.btn:hover,.card:hover{transform:translateY(-3px)}.grid button:hover img{transform:scale(1.05)}}
+@media(max-width:850px){.hero,.two{grid-template-columns:1fr}.hero{padding-top:100px}.arch{height:68vh}.bento{grid-template-columns:1fr 1fr}.grid{columns:2}
+#menu{display:block}nav{position:absolute;top:100%;right:0;flex-direction:column;align-items:flex-start;background:var(--bg);padding:26px 34px;width:min(280px,80vw);box-shadow:0 20px 40px #0002;display:none}nav.open{display:flex}}
+@media(max-width:520px){.bento{grid-template-columns:1fr}.card.w{grid-column:auto}.way li{grid-template-columns:1fr;gap:0}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<div id="pre">Cozy Nest</div>
+<header><a class="logo" href="#top">COZY NEST<small>WELIGAMA</small></a><button id="menu" aria-expanded="false">Menu</button>
+<nav><a href="#villa">The Villa</a><a href="#amenities">Amenities</a><a href="#gallery">Gallery</a><a href="#location">Location</a><a href="#reviews">Reviews</a><a class="btn" data-air>Book on Airbnb</a></nav></header>
+<section class="hero" id="top"><div><p style="margin:0 0 14px">★ 5.0 rated · Gurubebila, Weligama</p><h1>Your private tropical sanctuary, <em>moments from the ocean.</em></h1>
+<p>An airy, sunlit beach villa tucked inside a tranquil garden, a two-minute stroll from Gurubebila’s golden sands and surf.</p>
+<div class="cta"><a class="btn" data-air>Reserve your stay</a><a class="btn alt" href="#villa">Explore the villa</a></div></div>
+<div class="arch"><img src="img/entrance.jpg" alt="Carved wooden front door and teak chair on the villa porch"></div>
+<div class="stats"><span>2 guests</span><span>1 private bedroom</span><span>2-minute walk to the beach</span><span>High-speed Wi-Fi</span></div></section>
+<section class="linen two" id="villa"><div class="stack rv"><img src="img/living.jpg" alt="Sitting area with gold curtain, mirror and plants" loading="lazy"><div><img id="px" src="img/bed.jpg" alt="Plant stand beside a wooden armchair" loading="lazy"></div></div>
+<div class="rv"><h2>Slow mornings, <em>quiet nights</em></h2><p>An open-plan living space, private kitchen access and a lush garden, with no traffic or train noise. Cool off in your air-conditioned bedroom after a day in the surf.</p><q>Put the phone down, open a coconut and let the coast set the pace.</q></div></section>
+<section id="amenities"><h2>Everything you need, <em>nothing extra</em></h2><div class="bento"></div></section>
+<section class="linen" id="gallery"><h2>Look <em>around</em></h2><div class="tabs"></div><div class="grid">
+<!-- To swap photos, replace the files in img/ (keep the names) -->
+</div></section>
+<section class="two" id="location"><div class="rv"><h2>The South Coast, <em>on foot</em></h2><ul class="way">
+<li><b>Steps away</b><span>Main bus stop</span></li><li><b>2–5 min walk</b><span>Gurubebila Beach for quiet shores and sunsets</span></li><li><b>10–12 min walk</b><span>Weligama and Gurubebila surf breaks</span></li><li><b>25 min walk</b><span>Train station</span></li><li><b>Nearby</b><span>Cafés, beach bars and local restaurants</span></li></ul></div>
+<div class="map rv"><h3>Gurubebila, Weligama</h3><p>Southern Province, Sri Lanka</p><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/xruSYtZseP7jQANq8">Open in Google Maps</a></div></section>
+<section class="linen two"><div class="rv"><h2>Hosted <em>with heart</em></h2><p>Rithika and family welcome you with fresh coconuts from their garden. Ask for a home-cooked Sri Lankan meal, and for their tips on where to surf, eat and explore.</p></div><img class="rv" style="aspect-ratio:4/3;height:auto" src="img/dining.jpg" alt="Dining table for two" loading="lazy"></section>
+<section id="reviews" class="ctr"><h2>Guest <em>reflections</em></h2><div class="slides" tabindex="0"></div><div class="cta"><button class="btn alt" data-s="-1">Previous</button><button class="btn alt" data-s="1">Next</button></div></section>
+<section class="book ctr"><h2>Ready to wake up to <em>ocean breezes?</em></h2><p>Check your dates, or ask the family a question first.</p><div class="cta"><a class="btn" data-air>Check availability on Airbnb</a><a class="btn alt" target="_blank" rel="noopener" href="https://wa.me/94772359781"
+>Message on WhatsApp</a></div></section>
+<footer><h3>Cozy Nest: Weligama Beach Villa</h3>Gurubebila, Weligama, Sri Lanka<br><a href="#villa">The villa</a><a href="#gallery">Gallery</a><a href="#location">Location</a><a data-air>Airbnb</a><a target="_blank" rel="noopener" href="https://instagram.com/YOUR_HANDLE">Instagram</a><br>© 2026 Cozy Nest</footer>
+<dialog aria-label="Photo viewer"><img alt=""><button style="left:20px" data-g="-1" aria-label="Previous photo">‹</button><button style="left:calc(50% - 23px)" data-g="0" aria-label="Close">×</button><button style="right:20px" data-g="1" aria-label="Next photo">›</button></dialog>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$$('[data-air]').forEach(a=>{a.href='https://www.airbnb.com/rooms/1584843178819411779';a.target='_blank';a.rel='noopener'});
+$('.bento').innerHTML=[
+['w','M2 8q5-5 10 0t10 0M2 16q5-5 10 0t10 0','Beach in 2 minutes','Walk to Gurubebila Beach for a morning swim or sunset.'],
+['w','M3 11l9-8 9 8v10H3z','Living space and kitchen','A spacious private living room with kitchen access.'],
+['','M2 9q10-9 20 0M6 13q6-6 12 0M11 18h2','Remote-work ready','Fast, unlimited Wi-Fi for long stays.'],
+['','M12 21V9M12 13C3 13 4 4 4 4s8 0 8 9c0-7 8-7 8-7s0 7-8 7','Garden calm','Greenery, away from road and train noise.'],
+['','M2 6h20v7H2zM6 17v3M12 17v3M18 17v3','Air-conditioned bedroom','A cool, restful room for two.'],
+['','M5 21V3h8a5 5 0 010 10H5','Free private parking','On the premises, with a bus stop outside.'],
+['w','M12 21C-6 9 6-2 12 7c6-9 18 2 0 14','Family hospitality','Garden coconuts on arrival and optional home-cooked meals.']
+].map(([c,d,t,x])=>`<article class="card ${c} rv"><svg viewBox="0 0 24 24"><path d="${d}"/></svg><h3>${t}</h3><p>${x}</p></article>`).join('');
+const P=[['bed','Bedroom'],['living','Living & dining'],['entrance','Entrance'],['dining','Living & dining'],['bedside','Bedroom'],['shelf','Living & dining'],['kitchen','Living & dining'],['basin','Bathroom'],['plants','Living & dining'],['shower','Bathroom']];
+$('.grid').innerHTML=P.map(([n,c])=>`<button data-c="${c}"><img src="img/${n}.jpg" alt="${c}: ${n}" loading="lazy"></button>`).join('');
+$('.tabs').innerHTML=['All',...new Set(P.map(p=>p[1]))].map((c,i)=>`<button class="btn ${i?'alt':''}">${c}</button>`).join('');
+$$('.tabs button').forEach(b=>b.onclick=()=>{$$('.tabs button').forEach(x=>x.classList.toggle('alt',x!==b));$$('.grid button').forEach(g=>g.hidden=b.textContent!=='All'&&g.dataset.c!==b.textContent)});
+const d=$('dialog');let list=[],i=0;
+const show=n=>{i=(n+list.length)%list.length;d.querySelector('img').src=list[i].src;d.querySelector('img').alt=list[i].alt};
+$$('.grid button').forEach(b=>b.onclick=()=>{list=$$('.grid button:not([hidden]) img');d.showModal();show(list.indexOf(b.firstChild))});
+$$('[data-g]').forEach(b=>b.onclick=()=>+b.dataset.g?show(i+ +b.dataset.g):d.close());
+d.onkeydown=e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)};
+let x0;d.ontouchstart=e=>x0=e.touches[0].clientX;d.ontouchend=e=>{const m=e.changedTouches[0].clientX-x0;if(Math.abs(m)>50)show(i+(m<0?1:-1))};
+const S=$('.slides');
+S.innerHTML=[['Alex','More than just a stay; an unforgettable experience. Cool, spacious, zero traffic or train noise, and wonderfully fast unlimited internet for remote work.'],['Davide','Perfect accommodation close to all main surf spots and best restaurants. Super friendly hosts welcomed me with coconut from their tree.'],['Noeni','A very lovely stay. The family was extremely accommodating and cooked for us so well. Would come back anytime.'],['Felicitas','We felt right at home and spent 5 very quiet days. Best of all was the wonderful family.']].map(([n,t])=>`<figure><q>${t}</q><figcaption>${n} · ★★★★★</figcaption></figure>`).join('');
+let k=0,hold=false;const go=n=>{k=(n+4)%4;S.scrollTo({left:k*S.clientWidth,behavior:'smooth'})};
+S.onscroll=()=>k=Math.round(S.scrollLeft/S.clientWidth);
+$$('[data-s]').forEach(b=>b.onclick=()=>{hold=true;go(k+ +b.dataset.s)});
+S.onpointerdown=()=>hold=true;
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){setInterval(()=>hold||go(k+1),6000);addEventListener('scroll',()=>{const r=$('.stack').getBoundingClientRect();$('#px').parentNode.style.transform=`translateY(${r.top*.06}px)`},{passive:true})}
+const nav=$('nav'),m=$('#menu'),toggle=o=>{nav.classList.toggle('open',o);m.setAttribute('aria-expanded',o)};
+m.onclick=()=>toggle(!nav.classList.contains('open'));nav.onclick=e=>e.target.closest('a')&&toggle(false);
+addEventListener('scroll',()=>$('header').classList.toggle('on',scrollY>20),{passive:true});
+if('IntersectionObserver'in window){document.documentElement.classList.add('js');const o=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.08});$$('.rv').forEach(e=>o.observe(e))}
+</script></body></html>
